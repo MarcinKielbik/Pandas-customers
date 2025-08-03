@@ -1,0 +1,21 @@
+# 🐍 Ignoruj środowisko wirtualne
+venv/
+
+# 🧠 Pliki cache Pythona
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 📦 Pliki zależności tymczasowe
+*.egg
+*.egg-info/
+dist/
+build/
+
+# 🧪 Testowe pliki danych lub logi
+*.log
+*.tmp
+
+# VS Code / PyCharm (opcjonalnie)
+.vscode/
